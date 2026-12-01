@@ -1,0 +1,111 @@
+p {
+      color: #ffffff;
+    }
+    
+    body {
+      background-color: #343a40;
+    }
+    
+    h1 {
+      font-size: 2em;
+      color: #ffffff;
+    }
+ .nav .nav-link,
+.nav .nav-link.active {
+  color: #f7f0ea;
+}   
+.nav.nav-underline {
+  background-color: #283037;
+}
+
+
+header {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+#about {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  gap: 2rem;
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  text-align: left;
+}
+
+#about img {
+  display: block;
+  width: 40%;
+  max-width: 400px;
+  height: auto;
+  margin: 0;
+}
+
+#about p {
+  flex: 1;
+  max-width: 700px;
+  margin: 0;
+}
+
+@media (max-width: 700px) {
+  #about {
+    flex-direction: column;
+  }
+
+  #about img {
+    width: 100%;
+  }
+}
+p a,
+p a:visited {
+  color: #f7f0ea;
+}
+
+p a:hover,
+p a:focus {
+  color: #ffffff;
+}
+
+.flex-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.box {
+  background-color: lightblue;
+  padding: 20px;
+  text-align: center;
+}
+
+.quote {
+        position: relative;
+        padding-left: 20px;
+        font-style: italic;
+        color: #f7f0ea;
+      }
+      .quote a,
+.quote a:visited {
+  color: #f7f0ea;
+}
+
+.quote a:hover,
+.quote a:focus {
+  color: #ffffff;
+}
+      .quote::before {
+        content: '';
+        font-size: 40px;
+        position: absolute;
+        left: 0;
+        top: 0;
+        color: rgb(225, 221, 221);
+      }
+
+      
+#about.recordings {
+  flex-direction: column;
+  align-items: stretch;
+}
