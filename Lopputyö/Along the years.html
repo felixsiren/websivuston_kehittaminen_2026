@@ -1,0 +1,878 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Lopputyö</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="styles.css" />
+
+    <style>
+      html {
+        background: #0a0a0a;
+      }
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        overflow: hidden;
+      }
+      body {
+        background: transparent;
+      }
+      .credit {
+        position: fixed;
+        right: 8px;
+        bottom: 8px;
+        z-index: 1;
+        font:
+          11px "JetBrains Mono",
+          ui-monospace,
+          monospace;
+        color: #9a9a9a;
+        text-decoration: none;
+        background: rgba(10, 10, 10, 0.72);
+        padding: 2px 6px;
+        border-radius: 3px;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg">
+      <div class="container-fluid">
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="Recordings.html">Recordings</a>
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link active"
+                aria-current="page"
+                href="Along%20the%20years.html"
+                >Along the years</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="Links.html">Links</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <header>
+      <h1>Some of Joffe's gigs along the years</h1>
+    </header>
+
+    <main>
+      <div id="carouselExampleCaptions" class="carousel slide">
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="0"
+            class="active"
+            aria-current="true"
+            aria-label="Slide 1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="1"
+            aria-label="Slide 2"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="2"
+            aria-label="Slide 3"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="3"
+            aria-label="Slide 4"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="4"
+            aria-label="Slide 5"
+          ></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <video src="images/IMG_4179.mp4" controls playsinline></video>
+            <div class="carousel-caption d-none d-md-block">
+              <p>Tanner 5.7.2024</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <video src="images/kaiku1.mp4" controls></video>
+            <div class="carousel-caption d-none d-md-block">
+              <p>Kaiku 20.10.2024</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <video
+              src="images/5ba389c3-e95c-4399-aa8c-6de749ffcc40.mp4"
+              controls
+            ></video>
+            <div class="carousel-caption d-none d-md-block">
+              <p>Underground party 17.8.2024</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <video
+              src="images/d27d79e9-feaf-4ffc-b9b7-cd27a8cd048a.MP4"
+              controls
+            ></video>
+            <div class="carousel-caption d-none d-md-block">
+              <p>Underground party 01.04.2024</p>
+            </div>
+          </div>
+           <div class="carousel-item">
+            <video
+              src="images/IMG_4471.mp4"
+              controls
+            ></video>
+            <div class="carousel-caption d-none d-md-block">
+              <p>Kaiku 20.08.2023</p>
+            </div>
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </main>
+
+    <footer>
+      <p>Created by Felix Sirén 2026</p>
+    </footer>
+    <!-- made with asciify.art · https://asciify.art/ -->
+    <asciify-bg
+      type="wave"
+      color="#ffffff"
+      speed="1.8"
+      size="14"
+      badge="false"
+    ></asciify-bg>
+    <a
+      class="credit"
+      href="https://asciify.art/?utm_source=export&amp;utm_medium=html&amp;utm_campaign=wave"
+      >made with asciify.art</a
+    >
+    <script>
+      /*! asciify-bg v0.1.0 | MIT | https://asciify.art/backgrounds/embed-docs */
+      "use strict";
+      (() => {
+        var $ = Object.defineProperty;
+        var W = (e, t, r) =>
+          t in e
+            ? $(e, t, {
+                enumerable: !0,
+                configurable: !0,
+                writable: !0,
+                value: r,
+              })
+            : (e[t] = r);
+        var u = (e, t, r) => W(e, typeof t != "symbol" ? t + "" : t, r);
+        var S =
+            " \uFF71\uFF72\uFF73\uFF74\uFF75\uFF76\uFF77\uFF78\uFF79\uFF7A\uFF7B\uFF7C\uFF7D\uFF7E\uFF7F\uFF80\uFF81\uFF82\uFF83\uFF84\uFF85\uFF86\uFF87\uFF88\uFF89".split(
+              "",
+            ),
+          E = " .,:;-~+*#%@".split(""),
+          C = " .,:;ox%#*+@".split(""),
+          p = " \u2591\u2592\u2593\u2588";
+        function l(e, t) {
+          return Array.from({ length: t }, () => new Array(e).fill(" "));
+        }
+        var b = {
+            wave({ width: e, height: t, time: r }) {
+              let o = l(e, t);
+              for (let n = 0; n < e; n++) {
+                let i = Math.floor(
+                    t / 2 + Math.sin(n * 0.15 + r * 1.5) * (t / 3),
+                  ),
+                  s = Math.floor(t / 2 + Math.sin(n * 0.1 + r * 0.7) * (t / 4));
+                (i >= 0 && i < t && (o[i][n] = "~"),
+                  s >= 0 && s < t && (o[s][n] = "\u2248"));
+              }
+              return { chars: o };
+            },
+            rain({ width: e, height: t, time: r }) {
+              let o = l(e, t);
+              for (let n = 0; n < e; n++) {
+                let i = (r * 8 + n * 1.3) % (t + 5);
+                for (let s = 0; s < 6; s++) {
+                  let a = Math.floor(i) - s;
+                  a >= 0 && a < t && (o[a][n] = S[(s + n) % S.length]);
+                }
+              }
+              return { chars: o };
+            },
+            stars({ width: e, height: t, time: r }) {
+              let o = l(e, t);
+              for (let n = 0; n < t; n++)
+                for (let i = 0; i < e; i++) {
+                  let s = Math.sin(i * 12.9898 + n * 78.233) * 43758.5453,
+                    a = s - Math.floor(s);
+                  if (a > 0.985) {
+                    let c = Math.sin(r * 4 + i + n);
+                    o[n][i] = c > 0 ? "*" : "+";
+                  } else a > 0.97 && (o[n][i] = ".");
+                }
+              return { chars: o };
+            },
+            pulse({ width: e, height: t, time: r }) {
+              let o = l(e, t),
+                n = e / 2,
+                i = t / 2,
+                s = (Math.sin(r) + 1) * Math.min(e, t) * 0.3;
+              for (let a = 0; a < t; a++)
+                for (let c = 0; c < e; c++) {
+                  let d = Math.hypot(c - n, a - i),
+                    f = Math.abs(d - s);
+                  f < 4 && (o[a][c] = p[Math.floor((1 - f / 4) * 4)]);
+                }
+              return { chars: o };
+            },
+            noise({ width: e, height: t, time: r }) {
+              let o = l(e, t);
+              for (let n = 0; n < t; n++)
+                for (let i = 0; i < e; i++) {
+                  let s =
+                      Math.sin(i * 0.3 + n * 0.5 + r) *
+                      Math.cos(i * 0.2 - n * 0.4 + r),
+                    a = Math.floor((s + 1) * 0.5 * E.length);
+                  o[n][i] = E[Math.min(E.length - 1, Math.max(0, a))];
+                }
+              return { chars: o };
+            },
+            grid({ width: e, height: t, time: r }) {
+              let o = l(e, t),
+                n = Math.floor(r * 2) % 8;
+              for (let i = 0; i < t; i++)
+                for (let s = 0; s < e; s++) {
+                  let a = (s + n) % 8,
+                    c = (i + n) % 8;
+                  a === 0 && c === 0
+                    ? (o[i][s] = "+")
+                    : a === 0
+                      ? (o[i][s] = "|")
+                      : c === 0 && (o[i][s] = "-");
+                }
+              return { chars: o };
+            },
+            aurora({ width: e, height: t, time: r }) {
+              let o = l(e, t);
+              for (let n = 0; n < t; n++)
+                for (let i = 0; i < e; i++) {
+                  let s =
+                      Math.sin(i * 0.2 + r) +
+                      Math.sin(n * 0.3 - r * 0.5) +
+                      Math.sin((i + n) * 0.1 + r * 0.7),
+                    a = Math.floor(((s + 3) / 6) * p.length);
+                  o[n][i] = p[Math.min(p.length - 1, Math.max(0, a))];
+                }
+              return { chars: o };
+            },
+            silk({ width: e, height: t, time: r }) {
+              let o = l(e, t);
+              for (let n = 0; n < t; n++) {
+                let i = Math.sin(n * 0.2 + r) * e * 0.15;
+                for (let s = 0; s < e; s++) {
+                  let a = Math.sin((s + i) * 0.1 + r),
+                    c = Math.floor(((a + 1) / 2) * p.length);
+                  o[n][s] = p[Math.min(p.length - 1, c)];
+                }
+              }
+              return { chars: o };
+            },
+            void({ width: e, height: t, time: r }) {
+              let o = l(e, t),
+                n = e / 2,
+                i = t / 2;
+              for (let s = 0; s < t; s++)
+                for (let a = 0; a < e; a++) {
+                  let c = Math.hypot(a - n, s - i),
+                    d = Math.sin(c * 0.4 - r * 3);
+                  d > 0.7 ? (o[s][a] = ".") : d > 0.4 && (o[s][a] = ":");
+                }
+              return { chars: o };
+            },
+            morph({ width: e, height: t, time: r }) {
+              let o = l(e, t),
+                n = e / 2 + Math.sin(r) * e * 0.2,
+                i = t / 2 + Math.cos(r * 0.7) * t * 0.2;
+              for (let s = 0; s < t; s++)
+                for (let a = 0; a < e; a++) {
+                  let c = Math.hypot(a - n, s - i);
+                  c < 8 + Math.sin(r * 2) * 4
+                    ? (o[s][a] = "@")
+                    : c < 14
+                      ? (o[s][a] = "#")
+                      : c < 18 && (o[s][a] = ":");
+                }
+              return { chars: o };
+            },
+            fire({ width: e, height: t, time: r }) {
+              let o = l(e, t);
+              for (let n = 0; n < t; n++)
+                for (let i = 0; i < e; i++) {
+                  let s = Math.sin(i * 0.3 + r * 4) + Math.cos(n * 0.4 - r * 3),
+                    a = ((t - n) / t) * (s + 2),
+                    c = Math.floor(Math.min(a * 1.5, C.length - 1));
+                  c > 0 && (o[n][i] = C[c]);
+                }
+              return { chars: o };
+            },
+            circuit({ width: e, height: t, time: r }) {
+              let o = l(e, t);
+              for (let n = 0; n < t; n++)
+                for (let i = 0; i < e; i++) {
+                  let s = (i * 7 + n * 13) % 11;
+                  s === 0
+                    ? (o[n][i] = "\u2500")
+                    : s === 1
+                      ? (o[n][i] = "\u2502")
+                      : s === 2
+                        ? (o[n][i] = "\u253C")
+                        : s === 3 &&
+                          Math.sin(r * 3 + i + n) > 0.7 &&
+                          (o[n][i] = "\u25CF");
+                }
+              return { chars: o };
+            },
+            dna({ width: e, height: t, time: r }) {
+              let o = l(e, t);
+              for (let n = 0; n < t; n++) {
+                let i = Math.floor(e / 2 + Math.sin(n * 0.4 + r) * (e / 3)),
+                  s = Math.floor(
+                    e / 2 + Math.sin(n * 0.4 + r + Math.PI) * (e / 3),
+                  );
+                if (
+                  (i >= 0 && i < e && (o[n][i] = "A"),
+                  s >= 0 && s < e && (o[n][s] = "T"),
+                  n % 2 === 0)
+                ) {
+                  let a = Math.min(i, s),
+                    c = Math.max(i, s);
+                  for (let d = a + 1; d < c; d++) o[n][d] = "-";
+                }
+              }
+              return { chars: o };
+            },
+            terrain({ width: e, height: t, time: r }) {
+              let o = l(e, t);
+              for (let n = 0; n < e; n++) {
+                let i = Math.floor(
+                  t / 2 +
+                    Math.sin(n * 0.1 + r * 0.3) * 4 +
+                    Math.sin(n * 0.05 - r * 0.2) * 6,
+                );
+                for (let s = i; s < t; s++) {
+                  let a = Math.min(p.length - 1, s - i);
+                  o[s][n] = p[a];
+                }
+              }
+              return { chars: o };
+            },
+          },
+          B = Object.keys(b);
+        var T = 0.6;
+        function O(e, t, r, o, n = { cols: 1, rows: 1 }) {
+          let i = r > 0 ? r : 1,
+            s = o > 0 ? o : 1,
+            a = Number.isFinite(e) ? Math.max(0, e) : 0,
+            c = Number.isFinite(t) ? Math.max(0, t) : 0;
+          return {
+            cols: Math.max(n.cols, Math.ceil(a / i)),
+            rows: Math.max(n.rows, Math.ceil(c / s)),
+          };
+        }
+        var K =
+          "'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace";
+        var Q = 4,
+          j = 2;
+        function q(e) {
+          return !e || !Number.isFinite(e) || e <= 0 ? 1 : Math.min(j, e);
+        }
+        function w() {
+          let e = null,
+            t = null,
+            r = 0,
+            o = 0,
+            n = 0,
+            i = { cols: 0, rows: 0 },
+            s = () => {
+              var d;
+              return t
+                ? `${t.fontSize}px ${(d = t.fontFamily) != null ? d : K}`
+                : "";
+            },
+            a = () => {
+              if (!e || !t) return;
+              e.font = s();
+              let d = e.measureText("M").width;
+              n = d > 0 ? d : t.fontSize * T;
+              let f = O(r, o, n, t.fontSize, { cols: 0, rows: 0 });
+              ((i.cols = f.cols), (i.rows = f.rows));
+            },
+            c = () => {
+              if (!e || !t) return;
+              let d = q(t.pixelRatio);
+              ((e.canvas.width = Math.max(1, Math.round(r * d))),
+                (e.canvas.height = Math.max(1, Math.round(o * d))),
+                e.setTransform(d, 0, 0, d, 0, 0),
+                a());
+            };
+          return {
+            get grid() {
+              return i;
+            },
+            init(d, f) {
+              ((e = d), (t = { ...f }), a());
+            },
+            resize(d, f) {
+              ((r = Math.max(0, d)), (o = Math.max(0, f)), c());
+            },
+            update(d) {
+              if (!t) return;
+              let f = t;
+              ((t = { ...t, ...d }),
+                f.pixelRatio !== t.pixelRatio
+                  ? c()
+                  : (f.fontSize !== t.fontSize ||
+                      f.fontFamily !== t.fontFamily) &&
+                    a());
+            },
+            frame(d) {
+              if (
+                !e ||
+                !t ||
+                (t.background
+                  ? ((e.shadowBlur = 0),
+                    (e.fillStyle = t.background),
+                    e.fillRect(0, 0, r, o))
+                  : e.clearRect(0, 0, r, o),
+                i.cols === 0 || i.rows === 0)
+              )
+                return;
+              let f = b[t.type]({ width: i.cols, height: i.rows, time: d });
+              ((e.font = s()),
+                (e.textBaseline = "top"),
+                (e.fillStyle = t.color),
+                (e.shadowColor = t.color),
+                (e.shadowBlur = t.glow === !1 ? 0 : Q));
+              for (let h = 0; h < f.chars.length; h++) {
+                let R = f.chars[h].join("");
+                R.trim() !== "" && e.fillText(R, 0, h * t.fontSize);
+              }
+            },
+          };
+        }
+        var Y = "https://asciify.art",
+          X = "#00ff41",
+          J = { min: 0.1, max: 3, default: 1 },
+          Z = { min: 6, max: 24, default: 10 };
+        var ee = /^#?([0-9a-f]{3}|[0-9a-f]{6})$/i;
+        function z(e, t = X) {
+          if (!e) return t;
+          let r = e.trim();
+          return ee.test(r)
+            ? (r.startsWith("#") ? r : `#${r}`).toLowerCase()
+            : t;
+        }
+        function _(e, t) {
+          let r =
+            typeof e == "number" ? e : Number.parseFloat(e != null ? e : "");
+          return Number.isFinite(r)
+            ? Math.min(t.max, Math.max(t.min, r))
+            : t.default;
+        }
+        function L(e) {
+          return Math.round(_(e, J) * 10) / 10;
+        }
+        function I(e) {
+          return Math.round(_(e, Z));
+        }
+        function F(e, t = "embed") {
+          let r = new URLSearchParams({
+            utm_source: t,
+            utm_medium: "badge",
+            utm_campaign: e || "embed",
+          });
+          return `${Y}/?${r.toString()}`;
+        }
+        var y = {
+            green: "#00ff41",
+            cyan: "#00d4ff",
+            pink: "#ff79c6",
+            amber: "#ffb86c",
+            purple: "#bd93f9",
+            mint: "#50fa7b",
+            white: "#ffffff",
+            red: "#ff5555",
+          },
+          g = { min: 1, max: 60, default: 30 },
+          m = Object.freeze({
+            type: "rain",
+            color: y.green,
+            speed: 1,
+            size: 10,
+            fps: g.default,
+            paused: !1,
+            badge: !0,
+            background: "#0a0a0a",
+          }),
+          k = [
+            "type",
+            "color",
+            "speed",
+            "size",
+            "fps",
+            "paused",
+            "badge",
+            "background",
+          ],
+          te = new Set(["false", "0", "off", "no", "hide", "none"]);
+        function re(e) {
+          var r;
+          let t = e == null ? void 0 : e.trim().toLowerCase();
+          return (r = B.find((o) => o === t)) != null ? r : m.type;
+        }
+        function N(e, t = m.color) {
+          let r = e == null ? void 0 : e.trim().toLowerCase();
+          return r
+            ? Object.prototype.hasOwnProperty.call(y, r)
+              ? y[r]
+              : z(r, t)
+            : t;
+        }
+        function ne(e) {
+          var r;
+          let t = e == null ? void 0 : e.trim().toLowerCase();
+          return t === "transparent" || t === "none"
+            ? null
+            : N(t, (r = m.background) != null ? r : "#0a0a0a");
+        }
+        function oe(e) {
+          return L(e);
+        }
+        function ie(e) {
+          return I(e);
+        }
+        function G(e) {
+          let t = Number.parseFloat(e != null ? e : "");
+          return Number.isFinite(t)
+            ? Math.round(Math.min(g.max, Math.max(g.min, t)))
+            : g.default;
+        }
+        function P(e, t) {
+          return e == null ? t : !te.has(e.trim().toLowerCase());
+        }
+        function x(e) {
+          return {
+            type: re(e("type")),
+            color: N(e("color")),
+            speed: oe(e("speed")),
+            size: ie(e("size")),
+            fps: G(e("fps")),
+            paused: P(e("paused"), m.paused),
+            badge: P(e("badge"), m.badge),
+            background: ne(e("background")),
+          };
+        }
+        function H(e) {
+          return F(e, "component");
+        }
+        function U(e) {
+          return 1e3 / G(String(e));
+        }
+        function D(e) {
+          var o;
+          let t = (e != null ? e : "").trim().toLowerCase();
+          if (t === "" || t === "transparent") return !0;
+          let r =
+            (o = /^rgba?\(.*[,/]\s*([\d.]+%?)\s*\)$/.exec(t)) == null
+              ? void 0
+              : o[1];
+          return r !== void 0 && parseFloat(r) === 0;
+        }
+        function V(e, t) {
+          return !D(e) && !D(t);
+        }
+        var v = "asciify-bg",
+          se = `
+:host{display:block;position:absolute;inset:0;overflow:hidden;pointer-events:none;contain:content}
+:host([data-page]){position:fixed;z-index:-1}
+:host([hidden]){display:none}
+canvas{display:block;width:100%;height:100%}
+a{position:absolute;right:6px;bottom:6px;pointer-events:auto;padding:2px 6px;border-radius:3px;background:rgba(10,10,10,.72);border:1px solid rgba(255,255,255,.12);color:rgba(230,230,230,.78);font:11px/16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-decoration:none}
+a:hover,a:focus-visible{color:#fff}
+a[hidden]{display:none}
+`,
+          ae = 250,
+          ce = typeof HTMLElement == "undefined" ? class {} : HTMLElement,
+          M = class extends ce {
+            constructor() {
+              super();
+              u(
+                this,
+                "config",
+                x(() => null),
+              );
+              u(this, "canvas");
+              u(this, "badgeLink");
+              u(this, "renderer", null);
+              u(this, "raf", 0);
+              u(this, "lastTick", 0);
+              u(this, "time", 0);
+              u(this, "width", 0);
+              u(this, "height", 0);
+              u(this, "onScreen", !0);
+              u(this, "reducedMotion", !1);
+              u(this, "resizeObserver", null);
+              u(this, "intersectionObserver", null);
+              u(this, "motionQuery", null);
+              u(this, "tick", (r) => {
+                if (
+                  ((this.raf = requestAnimationFrame(this.tick)),
+                  !this.lastTick)
+                ) {
+                  this.lastTick = r;
+                  return;
+                }
+                let o = r - this.lastTick;
+                o < U(this.config.fps) - 1 ||
+                  ((this.lastTick = r),
+                  (this.time += (Math.min(o, ae) / 1e3) * this.config.speed),
+                  this.draw());
+              });
+              u(this, "onMotionChange", (r) => {
+                ((this.reducedMotion = r.matches), this.schedule());
+              });
+              u(this, "onVisibility", () => this.schedule());
+              u(this, "onWindowResize", () => this.measure());
+              let r = this.attachShadow({ mode: "open" }),
+                o = document.createElement("style");
+              ((o.textContent = se),
+                (this.canvas = document.createElement("canvas")),
+                this.canvas.setAttribute("aria-hidden", "true"),
+                (this.badgeLink = document.createElement("a")),
+                (this.badgeLink.target = "_blank"),
+                (this.badgeLink.rel = "noopener"),
+                (this.badgeLink.textContent = "asciify.art"),
+                this.badgeLink.setAttribute("part", "badge"),
+                this.badgeLink.setAttribute(
+                  "aria-label",
+                  "Made with asciify.art",
+                ),
+                r.append(o, this.canvas, this.badgeLink));
+            }
+            static get observedAttributes() {
+              return k;
+            }
+            get paused() {
+              return this.config.paused;
+            }
+            set paused(r) {
+              this.toggleAttribute("paused", !!r);
+            }
+            connectedCallback() {
+              var o, n, i, s, a;
+              (this.toggleAttribute(
+                "data-page",
+                this.parentElement === document.body,
+              ),
+                this.hasAttribute("role") ||
+                  this.setAttribute("role", "presentation"));
+              let r = this.canvas.getContext("2d");
+              r &&
+                ((this.config = this.readConfig()),
+                (this.renderer = w()),
+                this.renderer.init(r, this.rendererOptions()),
+                (this.motionQuery =
+                  (n =
+                    (o = window.matchMedia) == null
+                      ? void 0
+                      : o.call(window, "(prefers-reduced-motion: reduce)")) !=
+                  null
+                    ? n
+                    : null),
+                (this.reducedMotion = !!(
+                  (i = this.motionQuery) != null && i.matches
+                )),
+                (a =
+                  (s = this.motionQuery) == null
+                    ? void 0
+                    : s.addEventListener) == null ||
+                  a.call(s, "change", this.onMotionChange),
+                typeof ResizeObserver != "undefined"
+                  ? ((this.resizeObserver = new ResizeObserver(() =>
+                      this.measure(),
+                    )),
+                    this.resizeObserver.observe(this))
+                  : window.addEventListener("resize", this.onWindowResize),
+                typeof IntersectionObserver != "undefined" &&
+                  ((this.intersectionObserver = new IntersectionObserver(
+                    (c) => {
+                      let d = c[c.length - 1];
+                      d &&
+                        ((this.onScreen = d.isIntersecting), this.schedule());
+                    },
+                  )),
+                  this.intersectionObserver.observe(this)),
+                document.addEventListener(
+                  "visibilitychange",
+                  this.onVisibility,
+                ),
+                this.syncBadge(),
+                this.measure(),
+                this.hasAttribute("data-page") && this.warnIfCovered());
+            }
+            warnIfCovered() {
+              let r = (o) => getComputedStyle(o).backgroundColor;
+              V(r(document.documentElement), r(document.body)) &&
+                console.warn(
+                  "<asciify-bg>: <body> has an opaque background on top of the <html> background, which hides this full-page background. Move the colour to <html> (or use the background attribute) and leave <body> transparent.",
+                );
+            }
+            disconnectedCallback() {
+              var r, o, n, i;
+              (this.stop(),
+                (r = this.resizeObserver) == null || r.disconnect(),
+                (o = this.intersectionObserver) == null || o.disconnect(),
+                (this.resizeObserver = null),
+                (this.intersectionObserver = null),
+                (i =
+                  (n = this.motionQuery) == null
+                    ? void 0
+                    : n.removeEventListener) == null ||
+                  i.call(n, "change", this.onMotionChange),
+                window.removeEventListener("resize", this.onWindowResize),
+                document.removeEventListener(
+                  "visibilitychange",
+                  this.onVisibility,
+                ),
+                (this.renderer = null));
+            }
+            attributeChangedCallback(r, o, n) {
+              if (o === n) return;
+              let i = this.config;
+              ((this.config = this.readConfig()),
+                this.renderer &&
+                  (this.renderer.update(this.rendererOptions()),
+                  i.type !== this.config.type && (this.time = 0),
+                  this.syncBadge(),
+                  this.draw(),
+                  this.schedule()));
+            }
+            readConfig() {
+              return x((r) => this.getAttribute(r));
+            }
+            rendererOptions() {
+              return {
+                type: this.config.type,
+                color: this.config.color,
+                fontSize: this.config.size,
+                background: this.config.background,
+                pixelRatio: window.devicePixelRatio || 1,
+              };
+            }
+            syncBadge() {
+              ((this.badgeLink.hidden = !this.config.badge),
+                (this.badgeLink.href = H(this.config.type)));
+            }
+            measure() {
+              if (!this.renderer) return;
+              let r = this.clientWidth,
+                o = this.clientHeight;
+              (r === this.width && o === this.height) ||
+                ((this.width = r),
+                (this.height = o),
+                this.renderer.update({
+                  pixelRatio: window.devicePixelRatio || 1,
+                }),
+                this.renderer.resize(r, o),
+                this.draw(),
+                this.schedule());
+            }
+            draw() {
+              var r;
+              this.width > 0 &&
+                this.height > 0 &&
+                ((r = this.renderer) == null || r.frame(this.time));
+            }
+            get shouldAnimate() {
+              return (
+                !!this.renderer &&
+                !this.config.paused &&
+                !this.reducedMotion &&
+                this.onScreen &&
+                !document.hidden &&
+                this.width > 0 &&
+                this.height > 0
+              );
+            }
+            schedule() {
+              this.shouldAnimate
+                ? this.raf ||
+                  ((this.lastTick = 0),
+                  (this.raf = requestAnimationFrame(this.tick)))
+                : this.stop();
+            }
+            stop() {
+              (this.raf && cancelAnimationFrame(this.raf), (this.raf = 0));
+            }
+          };
+        function A() {
+          typeof customElements != "undefined" &&
+            (customElements.get(v) || customElements.define(v, M));
+        }
+        A();
+      })();
+    </script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
